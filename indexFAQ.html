@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Частые вопросы</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <header>
+        <a href="index.html"><div id="logo-pic" onclick="slowScroll('#top')"><img src="img\logo.png" alt="logo"></div></a>
+        <a href="index.html"><div id="logo">
+            <span>Интерком</span>
+        </div></a>
+        <div id="about">
+            <a href="index.html#main" title="О нас">О нас</a>
+            <a href="index.html#map" title="Где нас найти">Где нас найти</a>
+            <a href="index.html#forma" title="Обратная связь">Обратная связь</a>
+            <a href="indexTar.html#main" title="Тарифы">Тарифы</a>
+            <a href="#" title="FAQ" onclick="slowScroll('#faq')">Частые вопросы</a>
+        </div>
+    </header>
+
+    <div id="top">
+        <h1>Интерком</h1>
+        <h3>Домашний интернет и ТВ для каждого!</h3>
+    </div>
+
+    <div id="faq">
+        <div>
+            <span class="title">Что входит в пакеты услуг</span><br>
+            <p>Базовый пакет услуг включает безлимитный доступ в интернет с минимальной скоростью в 50 Мбит/с. 
+                По желанию абонента скорость передачи данных может быть увеличена до 100 Мбит/с за дополнительную плату. Так же
+                при необходимости возможно подключить дополнительный набор ТВ-каналов на любой вкус. 
+            </p>
+        </div>
+        <div>
+            <span class="title">Оплата</span><br>
+            <p>Вся необходимая сумма автоматически спишется с вашей карты, вам даже не нужно ничего подтверждать. Единственное, что от
+                вас нужно - это проверить наличие необходимой суммы перед днем оплаты. Однако, если у вас будет недостаточно средств, предоставляемых
+                услуг вас никто не лишит, вам будет дан 21 день на оплату счета без начисления процентов.
+            </p>
+        </div>
+        <div>
+            <span class="title">Почему вы должны выбрать нас?</span><br>
+            <p>
+                Мы молодая компания с гигантским потенциалом, приобретая услуги доступа в интернет у нас, вы делаете инвестицию. Как только
+                капитализация нашей компании превысит 100 млн. рублей все наши абоненты получат приятные бонусы и подарки.
+            </p>
+        </div>
+    </div>
+
+    <hr>
+    <footer>
+        <p style="float:center; text-align: justify; width: 50%;">
+            Продолжая использовать наш сайт, вы даете согласие на обработку файлов Cookies и других пользовательских данных, в соответствии с Политикой конфиденциальности и Пользовательским соглашением.
+        </p>
+        <p>
+            Контактный телефон: <b>+7 (999) 555-05-05</b>.
+        </p>
+        <p>
+            Почтовый адрес: <b>info@inter.com</b>.
+        </p>
+        <p style="float:right; margin-bottom: 20px;">
+            @Интерком, Все права защищены
+        </p>
+    </footer>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
+    <script>
+        function slowScroll(id){
+            $('html, body').animate({
+                scrollTop: $(id).offset().top
+            }, 500);
+        }
+
+        $(document).on("scroll", function () {
+            if($(window).scrollTop() === 0)
+                $("header").removeClass("fixed");
+            else
+                $("header").attr("class", "fixed");
+        });
+    </script>
+</body>
+</html>

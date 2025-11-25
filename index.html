@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Интерком</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <header>
+        <div id="logo-pic" onclick="slowScroll('#top')"><img src="img\logo.png" alt="logo"></div>
+        <div id="logo" onclick="slowScroll('#top')">
+            <span>Интерком</span>
+        </div>
+        <div id="about">
+            <a href="#" title="О нас" onclick="slowScroll('#main')">О нас</a>
+            <a href="#" title="Где нас найти" onclick="slowScroll('#map')">Где нас найти</a>
+            <a href="#" title="Обратная связь" onclick="slowScroll('#forma')">Обратная связь</a>
+            <a href="indexTar.html#main" title="Тарифы" onclick="slowScroll('#main')">Тарифы</a>
+            <a href="indexFAQ.html#faq" title="FAQ" >Частые вопросы</a>
+        </div>
+    </header>
+
+    <div id="top">
+        <h1>Интерком</h1>
+        <h3>Домашний интернет и ТВ для каждого!</h3>
+    </div>
+
+    <div id="main">
+        <div>
+            <h2>О нас</h2>
+        </div>
+        <div class="text">
+            <span>
+                ПАО «Интерком»  — интегрированный провайдер цифровых услуг и решений,
+                охватывающий тысячи домохозяйств, государственных и частных организаций.
+	            Компания относительно недавно на рынке услуг высокоскоростного доступа в интернет и платного телевидения. 
+                Количество клиентов услуг доступа в интернет с использованием оптических технологий и платного ТВ
+                составляет около 50 тыс.
+            </span>
+        </div>
+        <br><br>
+        <div id="list">
+            <div>
+                <h2 style="font-size: 2em;">Домашний интернет<h2>
+            </div>
+            <div class="text">
+                <span>
+                    Мы предоставляем бесперебойный, высокоскоростной доступ в интернет, который позволит вам сосредоточиться на вашей работе, учебе , или хобби.
+Мы готовы предоставить вам возможность использовать выделенную линию, чтобы вы могли работать с клиентами и партнерами, а также принимать платежи.
+                </span>
+            </div>
+            <div style="margin-top: 15px;">
+                <h2 style="font-size: 2em;">Интерактивное ТВ<h2>
+            </div>
+            <div class="text" style="margin-top: 15px;">
+                <span>
+                    Также в нашем ассортименте присутствует интерактивное ТВ с домашним кинотеатром Wink. С нами вы сможете смотреть телеканалы на любой вкус: новости, спорт, кино, музыку, детские программы и многое другое.
+А еще, вы получите доступ к тысячам фильмов и сериалов в цифровом качестве.
+                </span>
+            </div>
+        </div>
+        
+    </div>
+
+    <div id="map">
+        <h2>Где нас найти</h2>
+        <h3>Время работы 9:00 - 19:00 (СБ, ВС - выходные)</h3>
+        <div style="position:relative;overflow:hidden;">
+            <a href="https://yandex.ru/maps/75/vladivostok/?utm_medium=mapframe&utm_source=maps" style="color:#eee;font-size:12px;position:absolute;top:0px;">Владивосток</a>
+            <a href="https://yandex.ru/maps/75/vladivostok/house/ulitsa_balyayeva_35kb/ZUoHaA5jQEADWUJuYGJwc3VhZQ4=/?ll=131.939963%2C43.128735&utm_medium=mapframe&utm_source=maps&z=18.8" style="color:#eee;font-size:12px;position:absolute;top:14px;">Улица Баляева, 35кБ — Яндекс Карты</a>
+            <iframe src="https://yandex.ru/map-widget/v1/-/CCUvMOEtkB" width="60%" height="400" frameborder="1" allowfullscreen="true" style="position:relative;"></iframe></div>
+    </div>
+
+    <div id="forma">
+        <center><h5>Задайте нам вопрос</h5></center>
+        <form id="formInput">
+            <label for="name">Имя <span>*</span></label><br>
+            <input type="text" placeholder="Введите имя" name="name" id="name"><br>
+            <label for="email">Ваша почта <span>*</span></label><br>
+            <input type="email" placeholder="Введите email" name="email" id="email"><br>
+            <label for="message">Сообщение <span>*</span></label><br>
+            <textarea placeholder="Введите ваше сообщение" name="message" id="message"></textarea><br>
+            <div id="mess_send" class="btn">Отправить</div>
+        </form>
+    </div>
+
+    <hr>
+    <footer>
+        <p style="float:center; text-align: justify; width: 50%;">
+            Продолжая использовать наш сайт, вы даете согласие на обработку файлов Cookies и других пользовательских данных, в соответствии с Политикой конфиденциальности и Пользовательским соглашением.
+        </p>
+        <p>
+            Контактный телефон: <b>+7 (999) 555-05-05</b>.
+        </p>
+        <p>
+            Почтовый адрес: <b>info@inter.com</b>.
+        </p>
+        <p style="float:right; margin-bottom: 20px;">
+            @Интерком, Все права защищены
+        </p>
+    </footer>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
+    <script>
+        function slowScroll(id){
+            $('html, body').animate({
+                scrollTop: $(id).offset().top
+            }, 500);
+        }
+
+        $(document).on("scroll", function () {
+            if($(window).scrollTop() === 0)
+                $("header").removeClass("fixed");
+            else
+                $("header").attr("class", "fixed");
+        });
+    </script>
+</body>
+</html>
